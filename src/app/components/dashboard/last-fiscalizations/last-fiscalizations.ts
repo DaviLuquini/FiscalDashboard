@@ -4,10 +4,11 @@ import { CommonModule } from '@angular/common';
 import { Fiscalization, FiscalizationService } from '../../../services/fiscalization.service';
 import { Observable } from 'rxjs';
 import { map } from 'rxjs/operators';
+import { FiscalizationSkeleton } from "../../skeleton-loading/fiscalization-skeleton/fiscalization-skeleton";
 
 @Component({
   selector: 'app-last-fiscalizations',
-  imports: [CommonModule, LucideAngularModule],
+  imports: [CommonModule, LucideAngularModule, FiscalizationSkeleton],
   templateUrl: './last-fiscalizations.html',
   styleUrl: './last-fiscalizations.scss',
 })
@@ -24,9 +25,12 @@ export class LastFiscalizations {
   public readonly Book = Book;
   public readonly ThumbsUp = ThumbsUp;
   public readonly lastFiscalizations$: Observable<Fiscalization[]> =
-    this.fiscalizationService.getLastFiscalizations().pipe(
+    this.fiscalizationService.getFiscalizations().pipe(
       map(result => result.latestFiscalizations)
     );
 
-
+  onAccess(f: Fiscalization) {
+    alert(`Acessando: ${f.name}`);
+    console.log('Simulated access to fiscalization:', f);
+  }
 }

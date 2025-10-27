@@ -18,7 +18,7 @@ export class FiscalizationService {
 
   constructor() {}
 
-  getLastFiscalizations() {
+  getFiscalizations() {
     const latestFiscalizations: Fiscalization[] = [
       {
         name: 'Academia da Superação e Vitória',
@@ -82,6 +82,6 @@ export class FiscalizationService {
     return of({
       latestFiscalizations,
       upcomingFiscalizations
-    });
+    }).pipe(delay(1500));
   }
 }

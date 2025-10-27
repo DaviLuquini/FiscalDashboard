@@ -4,10 +4,15 @@
     <div class="flex flex-col w-full bg-gray-300">
         <app-subheader></app-subheader>
         <div class="flex flex-col gap-2 p-4">
-            <div class="grid grid-cols-2 grid-rows-2 gap-4">
-                <app-card-company-numbers></app-card-company-numbers>
-                <app-card-company-graphics></app-card-company-graphics>
-                <app-last-fiscalizations></app-last-fiscalizations>
+            <div class="flex flex-col gap-4">
+                <div class="flex flex-row gap-4">
+                    <app-card-company-numbers></app-card-company-numbers>
+                    <app-card-company-graphics></app-card-company-graphics>
+                </div>
+                <div class="flex flex-row gap-4 w-full">
+                    <app-last-fiscalizations></app-last-fiscalizations>
+                    <app-next-fiscalizations></app-next-fiscalizations>
+                </div>
             </div>
         </div>
     </div>
