@@ -3,6 +3,8 @@
 ## Visão Geral
 
 Aplicação front-end construída com Angular 20 para o painel do Sistema de Fiscalização do CREF22/ES. Utiliza Tailwind CSS para estilização, ícones Lucide e arquitetura standalone components.
+ 
+ <img width="1918" height="910" alt="Captura de tela 2025-10-27 130821" src="https://github.com/user-attachments/assets/d0fb27d1-78c2-4fa7-a14f-be1b2117b246" />
 
 ## Tecnologias Utilizadas
 
