@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { of, delay } from 'rxjs';
 
-export interface Inspection {
+export interface Fiscalization {
   name: string;
   responsible: string;
   visitDate: string;
@@ -14,12 +14,12 @@ export interface Inspection {
 @Injectable({
   providedIn: 'root'
 })
-export class InspectionService {
+export class FiscalizationService {
 
   constructor() {}
 
-  getInspections() {
-    const latestInspections: Inspection[] = [
+  getLastFiscalizations() {
+    const latestFiscalizations: Fiscalization[] = [
       {
         name: 'Academia da Superação e Vitória',
         responsible: 'José Luiz',
@@ -49,7 +49,7 @@ export class InspectionService {
       }
     ];
 
-    const upcomingInspections: Inspection[] = [
+    const upcomingFiscalizations: Fiscalization[] = [
       {
         name: 'Academia da Saúde de Linhares',
         responsible: 'José Luiz',
@@ -80,8 +80,8 @@ export class InspectionService {
     ];
 
     return of({
-      latestInspections,
-      upcomingInspections
-    }).pipe(delay(1500));
+      latestFiscalizations,
+      upcomingFiscalizations
+    });
   }
 }

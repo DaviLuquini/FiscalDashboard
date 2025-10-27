@@ -4,10 +4,11 @@ import { Sidebar } from "../../components/sidebar/sidebar";
 import { Subheader } from "../../components/subheader/subheader";
 import { CardCompanyNumbers } from "../../components/dashboard/card-company-numbers/card-company-numbers";
 import { CardCompanyGraphics } from "../../components/dashboard/card-company-graphics/card-company-graphics";
+import { LastFiscalizations } from "../../components/dashboard/last-fiscalizations/last-fiscalizations";
 
 @Component({
   selector: 'app-home',
-  imports: [Header, Sidebar, Subheader, CardCompanyNumbers, CardCompanyGraphics],
+  imports: [Header, Sidebar, Subheader, CardCompanyNumbers, CardCompanyGraphics, LastFiscalizations],
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })

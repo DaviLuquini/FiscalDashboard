@@ -1,14 +1,32 @@
-import { Component } from '@angular/core';
-import { ChevronDown, LucideAngularModule, Maximize2, X } from 'lucide-angular';
+import { Component, inject } from '@angular/core';
+import { Book, Calendar, ChevronDown, LucideAngularModule, Map, MapPin, Maximize2, Search, ThumbsUp, User, X } from 'lucide-angular';
+import { CommonModule } from '@angular/common';
+import { Fiscalization, FiscalizationService } from '../../../services/fiscalization.service';
+import { Observable } from 'rxjs';
+import { map } from 'rxjs/operators';
 
 @Component({
   selector: 'app-last-fiscalizations',
-  imports: [LucideAngularModule],
+  imports: [CommonModule, LucideAngularModule],
   templateUrl: './last-fiscalizations.html',
   styleUrl: './last-fiscalizations.scss',
 })
 export class LastFiscalizations {
+  private readonly fiscalizationService = inject(FiscalizationService);
   public readonly ChevronDown = ChevronDown;
   public readonly Maximize2 = Maximize2;
   public readonly X = X;
+  public readonly Search = Search;
+  public readonly User = User;
+  public readonly Map = Map;
+  public readonly MapPin = MapPin;
+  public readonly Calendar = Calendar;
+  public readonly Book = Book;
+  public readonly ThumbsUp = ThumbsUp;
+  public readonly lastFiscalizations$: Observable<Fiscalization[]> =
+    this.fiscalizationService.getLastFiscalizations().pipe(
+      map(result => result.latestFiscalizations)
+    );
+
+
 }
