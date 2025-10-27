@@ -1,0 +1,76 @@
+<div class="flex flex-col h-full w-10 lg:w-55">
+    <div class="flex flex-col bg-gray-900 p-5 gap-1 items-center justify-center">
+        <img class="rounded-full h-10 w-10 lg:w-20 lg:h-20" src="assets/images/img-profile.png" alt="Human" />
+        <div class="flex flex-row lg:gap-1 justify-center items-center ml-5">
+            <span class="font-bold text-center text-[8px] text-white lg:text-lg">
+                João da Silva
+            </span>
+            <lucide-icon icon color="white" class="w-6 h-6 cursor-pointer mt-0.5" [img]="ChevronDown"></lucide-icon>
+        </div>
+        <span class="text-[8px] lg:text-sm text-gray-500">Perfil Fiscal</span>
+    </div>
+    <div class="flex flex-col p-2 gap-4 bg-gray-800 h-full">
+        <div class="flex flex-col gap-2">
+            <span class="lg:text-sm text-gray-500">MENU</span>
+            <app-sidebar-button>
+                <lucide-icon icon color="white" class="w-4 h-4 cursor-pointer" [img]="House"></lucide-icon>
+                <span text class="text-white text-xs">Home</span>
+            </app-sidebar-button>
+            <app-sidebar-button>
+                <lucide-icon icon color="white" class="w-4 h-4 cursor-pointer" [img]="Settings"></lucide-icon>
+                <span text class="text-white text-xs">Menu 1</span>
+            </app-sidebar-button>
+            <app-sidebar-button>
+                <lucide-icon icon color="white" class="w-4 h-4 cursor-pointer" [img]="Menu"></lucide-icon>
+                <span text class="text-white text-xs">Menu 2</span>
+            </app-sidebar-button>
+            <app-sidebar-button>
+                <lucide-icon icon color="white" class="w-4 h-4 cursor-pointer" [img]="Columns4"></lucide-icon>
+                <span text class="text-white text-xs">Menu 3</span>
+            </app-sidebar-button>
+            <app-sidebar-button>
+                <lucide-icon icon color="white" class="w-4 h-4 cursor-pointer"
+                    [img]="ChartNoAxesCombined"></lucide-icon>
+                <span text class="text-white text-xs">Menu 4</span>
+            </app-sidebar-button>
+            <app-sidebar-button>
+                <lucide-icon icon color="white" class="w-4 h-4 cursor-pointer" [img]="Mail"></lucide-icon>
+                <span text class="text-white text-xs">Comunicados</span>
+            </app-sidebar-button>
+            <app-sidebar-button>
+                <lucide-icon icon color="white" class="w-4 h-4 cursor-pointer" [img]="MapPin"></lucide-icon>
+                <span text class="text-white text-xs">Mapas</span>
+            </app-sidebar-button>
+        </div>
+        <div class="flex flex-col gap-2">
+            <span class="lg:text-sm text-gray-500">CONFIGURAÇÕES DA CONTA</span>
+            <div class="flex flex-col px-2 gap-1
+            text-white">
+                <div class="flex flex-row gap-2 justify-between items-center">
+                    <span class="text-[10px]">Compartilhar Local</span>
+                    <label class="relative inline-flex items-center cursor-pointer">
+                        <input type="checkbox" class="sr-only peer">
+                        <div
+                            class="w-9 h-5 bg-gray-400 peer-focus:outline-none rounded-full peer peer-checked:bg-emerald-400 transition">
+                        </div>
+                        <div
+                            class="absolute left-0.5 top-0.5 bg-white w-4 h-4 rounded-full transition-all peer-checked:translate-x-4">
+                        </div>
+                    </label>
+                </div>
+                <div class="flex flex-row gap-2 justify-between items-center">
+                    <span class="text-[10px]">Ativar Notificações</span>
+                    <label class="relative inline-flex items-center cursor-pointer">
+                        <input type="checkbox" class="sr-only peer">
+                        <div
+                            class="w-9 h-5 bg-gray-400 peer-focus:outline-none rounded-full peer peer-checked:bg-emerald-400 transition">
+                        </div>
+                        <div
+                            class="absolute left-0.5 top-0.5 bg-white w-4 h-4 rounded-full transition-all peer-checked:translate-x-4">
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

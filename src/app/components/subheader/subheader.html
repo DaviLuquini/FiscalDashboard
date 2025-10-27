@@ -1,0 +1,23 @@
+<div class="flex flex-row items-center justify-between py-3 px-2
+bg-gray-200 w-full">
+    <div class="flex flex-col gap-1">
+        <span class="text-lg">
+            Home - Perfil Fiscal
+        </span>
+        <span class="text-gray-500 text-sm">
+            Bem vindo ao Sistema de Fiscalização do CREF22/ES
+        </span>
+    </div>
+    <div class="flex flex-col gap-1 items-center">
+        <span class="text-gray-500 text-sm">
+            VOCÊ ESTÁ AQUI: <span class="text-black">Home-Dashboard</span>
+        </span>
+        <div class="flex flex-row gap-1 p-1 bg-white cursor-pointer">
+            <lucide-icon icon class="w-6 h-6" [img]="Calendar"></lucide-icon>
+            <span class="text-gray-800 text-base">
+                {{ currentDate | date: 'dd/MM/yyyy' }}
+            </span>
+            <lucide-icon icon class="w-6 h-6" [img]="ChevronDown"></lucide-icon>
+        </div>
+    </div>
+</div>

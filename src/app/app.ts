@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { LucideAngularModule } from "lucide-angular";
+import { Home } from "./pages/home/home";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [LucideAngularModule, Home],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

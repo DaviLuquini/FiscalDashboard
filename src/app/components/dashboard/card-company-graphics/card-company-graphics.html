@@ -1,0 +1,53 @@
+<div class="flex flex-row gap-2 h-full w-full">
+    <div class="flex flex-col bg-white p-3 w-full">
+        <div class="flex flex-row items-center justify-between border-b 
+        border-gray-300 pb-1 w-full">
+            <span class="text-xs text-gray-700 uppercase">
+                Situação das empresas ativas
+            </span>
+            <div class="flex flex-row gap-1">
+                <lucide-icon icon class="w-3 h-3 cursor-pointer" [img]="Maximize2"></lucide-icon>
+                <lucide-icon icon class="w-3 h-3 cursor-pointer" [img]="ChevronDown"></lucide-icon>
+                <lucide-icon icon class="w-3 h-3 cursor-pointer" [img]="X"></lucide-icon>
+            </div>
+        </div>
+        <div class="relative flex items-center justify-center mt-6">
+            <div class="w-40 h-40 rounded-full bg-gray-200 flex items-center justify-center relative">
+                <div class="absolute w-40 h-40 rounded-full border-14 border-emerald-500 border-t-yellow-400 
+                    border-r-orange-400 border-b-red-500 rotate-120">
+                </div>
+                <div class="absolute w-30 h-30 bg-white rounded-full"></div>
+                <div class="absolute text-center">
+                    <p class="text-base font-bold text-emerald-600">Regularizado</p>
+                    <p class="text-lg font-bold text-emerald-600">70%</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="flex flex-col bg-white p-3 w-full">
+        <div class="flex flex-row items-center justify-between border-b 
+        border-gray-300 pb-1 w-full">
+            <span class="text-base text-gray-700 uppercase">
+                META MENSAL DE FISCALIZAÇÃO
+            </span>
+            <lucide-icon icon class="w-3 h-3 cursor-pointer" [img]="Maximize2"></lucide-icon>
+        </div>
+        <div class="relative flex flex-col items-center justify-center mt-6">
+            <div class="relative w-48 h-24 overflow-hidden">
+                <div class="absolute w-48 h-48 rounded-full border-16 border-gray-200 border-b-transparent"></div>
+                <div class="absolute w-48 h-48 rounded-full border-16 border-transparent border-l-teal-400 border-t-teal-400"
+                    style="clip-path: polygon(0 0, 100% 0, 100% 100%, 60% 100%, 60% 50%, 0 50%);">
+                </div>
+                <div class="absolute inset-0 flex items-end justify-center pb-2">
+                    <div class="w-1 h-16 bg-gray-800 origin-bottom transform rotate-108"
+                        style="transform: rotate(-60deg); transform-origin: bottom center;">
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-between w-full px-4 mt-2">
+                <span class="text-2xl font-bold text-teal-500">121</span>
+                <span class="text-2xl font-bold text-gray-400">200</span>
+            </div>
+        </div>
+    </div>
+</div>
